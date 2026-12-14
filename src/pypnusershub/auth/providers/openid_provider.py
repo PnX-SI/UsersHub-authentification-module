@@ -314,7 +314,7 @@ class OpenIDConnectProvider(OAuth2Provider):
                 client_id=oauth_provider.client_id,
             )
 
-        return self._redirect_to_login_prompt()
+        # SSO_LOGOUT=False: local session only, same as LocalProvider.revoke().
 
 
 # Legacy alias: this class used to be named OpenIDProvider, despite only
